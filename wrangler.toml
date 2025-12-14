@@ -1,0 +1,6 @@
+name = "strava-chart-api"
+main = "src/index.ts"
+compatibility_date = "2023-12-01"
+
+# Environment variables (add your token via dashboard or wrangler secret)
+# Run: wrangler secret put STRAVA_ACCESS_TOKEN
